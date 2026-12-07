@@ -8,3 +8,4 @@ const app = createApp();
 app.listen(apiPort, () => {
   console.log(`OctoFit API listening at ${apiBaseUrl()}`);
 });
+// Step 3 validation trigger
